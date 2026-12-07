@@ -1,5 +1,6 @@
+# SFTV Earth3 shitposts and stuff
 
-# pdn files (for making custom versions/additions)
+## pdn files (for making custom versions/additions)
 
 [i will die for my country.pdn](propaganda/i%20will%20die%20for%20georgia.pdn)
 
@@ -10,7 +11,7 @@
 [sftv3_v3.pdn - alternative map projection, was hard to find references for rivers and borders b/c of the projection](sftv3_v3.pdn)
 
 
-# images
+## images
 
 ![French destruction](propaganda/french%20destruction.png)
 ![map blank](map_renders/map_blank.png)
