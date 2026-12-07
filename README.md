@@ -20,3 +20,4 @@
 ![georgia flag](georgia/flagwithlatnlong.png)
 ![i will die for georgia](georgia/i%20will%20die%20for%20georgia.png)
 ![OG dynmap](minecraft/_OG_DYNMAP.png)
+![delete france](delete_france_wargoal.png)
